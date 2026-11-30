@@ -39,6 +39,10 @@ services:
     image: ghcr.io/open-webui/open-webui:0.13.4@sha256:d5168bfbc28609eff5bea1b438dd864cf64d185cf6582c02244865e18385b901
     ports:
       - "3005:8080"
+    ulimits:
+      nofile:
+        soft: 65536
+        hard: 65536
     volumes:
       - ./volumes/open-webui:/app/backend/data
     environment:
