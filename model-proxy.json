@@ -64,6 +64,18 @@
     }
   },
   "models": {
+    "openrouter/deepseek/deepseek-v4.1-flash-1214": {
+      "provider": "openrouter",
+      "upstream": "deepseek/deepseek-v4.1-flash-1214",
+      "extra_body": {
+        "provider": {
+          "order": ["wafer/mxfp4", "relace/fp4", "deepinfra/fp8"],
+          "allow_fallbacks": false,
+          "zdr": true,
+          "data_collection": "deny"
+        }
+      }
+    },
     "openrouter/deepseek/deepseek-v4.1-flash-1017": {
       "provider": "openrouter",
       "upstream": "deepseek/deepseek-v4.1-flash-1017",
