@@ -61,6 +61,14 @@
           "zdr": true
         }
       }
+    },
+    "zerosignal": {
+      "type": "openai-compatible",
+      "base_url": "http://zs-proxy:9376/v1",
+      "dial_timeout": "10s",
+      "api_key_env": "ZEROSIGNAL_API_KEY",
+      "response_header_timeout": "120s",
+      "passthrough_models": true
     }
   },
   "models": {

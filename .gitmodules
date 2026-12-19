@@ -1,3 +1,7 @@
 [submodule "model-proxy"]
 	path = model-proxy
 	url = https://github.com/joe-p/model-proxy
+[submodule "zs-proxy"]
+	path = zs-proxy
+	url = https://github.com/joe-p/zs-proxy
+	branch = docker

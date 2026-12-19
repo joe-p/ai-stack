@@ -1,5 +1,6 @@
 volumes:
   dashboard-data:
+  zs-data:
 
 services:
   model-proxy:
@@ -62,3 +63,14 @@ services:
       args:
         VERSION: 0.8.4
 
+  zs-proxy:
+    build: ./zs-proxy/
+    image: zs-proxy:local
+    restart: unless-stopped
+    expose:
+      - 9376
+    volumes:
+      - zs-data:/data
+    environment:
+      ZEROSIGNAL_KEYSTORE_PASSPHRASE: ${ZEROSIGNAL_KEYSTORE_PASSPHRASE:?set ZEROSIGNAL_KEYSTORE_PASSPHRASE}
+    stop_grace_period: 60s
